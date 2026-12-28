@@ -96,15 +96,19 @@ class Listener:
     def __init__(self):
         from faster_whisper import WhisperModel
         self.model = WhisperModel("base.en", device="cpu", compute_type="int8")
-    def __call__(self, path):  # ffmpeg reads the saved file, so what is checked is what people will hear
+    def __call__(self, path, again=False):  # ffmpeg reads the saved file, so what is checked is what people will hear
         raw = subprocess.run(["ffmpeg", "-loglevel", "error", "-i", str(path), "-f", "f32le", "-ar", "16000", "-ac", "1", "-"], capture_output=True, check=True).stdout
-        return " ".join(s.text for s in self.model.transcribe(np.frombuffer(raw, "<f4"), language="en", beam_size=5)[0])
+        # the second listen skips silence, where this kind of model sometimes makes up sentences nobody said
+        more = {"vad_filter": True, "condition_on_previous_text": False} if again else {}
+        return " ".join(s.text for s in self.model.transcribe(np.frombuffer(raw, "<f4"), language="en", beam_size=5, **more)[0])
 
 
 def record(card, lines, voice, path, say, hear):
     pcm, at = join([say(aloud(x), voice) for x in lines])
     bad = faults(lines, pcm, at); save(pcm, path)
     heard = hear(path); miss = missed(" ".join(lines), heard)
+    if miss > .12 and isinstance(hear, Listener):
+        print(f"     first listen: {heard}"); heard = hear(path, again=True); miss = missed(" ".join(lines), heard)
     if miss > .12: bad.append(f"{miss:.0%} of words differ")
     print(f"{'ok  ' if not bad else 'FAIL'} {card} {voice} {len(pcm) / RATE:.1f}s, words differing {miss:.0%}", *bad, *([f"\n     heard: {heard}"] if miss else []), flush=True)
     return {"f": str(path.relative_to(ROOT / "voice")), "at": at, "d": round(len(pcm) / RATE, 2), "crc": zlib.crc32("\n".join(lines).encode())}, bad
