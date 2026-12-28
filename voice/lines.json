@@ -1,0 +1,242 @@
+{
+ "s-goods-1": [
+  "Count a little, often",
+  "Checking a few shelves every day finds mistakes while the cause is still fresh.",
+  "One big yearly count finds the same mistakes long after anyone remembers them."
+ ],
+ "s-goods-2": [
+  "Spare stock buys time",
+  "Spare stock covers late trucks and surprise orders.",
+  "How much you need depends on how unpredictable those two are, not on how big the warehouse is."
+ ],
+ "s-goods-3": [
+  "Fast movers near the door",
+  "A lot of a picker’s shift can go to walking.",
+  "Giving the busiest items the closest, easiest spots saves more time than asking people to walk faster."
+ ],
+ "s-goods-4": [
+  "Earliest date goes out first",
+  "When goods expire, ship the stock with the earliest date before the newer stock.",
+  "It only works if put-away keeps those pallets reachable."
+ ],
+ "s-goods-5": [
+  "Lead time sets the reorder point",
+  "The wait between ordering and receiving decides how early you must reorder.",
+  "If the wait doubles, the reorder point has to rise too, even when sales stay flat."
+ ],
+ "s-goods-6": [
+  "A ripple becomes a wave",
+  "When each link in a supply chain adds a little extra to its order, a small change in shop sales can reach the factory as a huge one.",
+  "Sharing the real sales numbers calms it down."
+ ],
+ "s-money-1": [
+  "Fees compound too",
+  "A yearly fee is taken from the whole balance, so its cost grows along with your savings.",
+  "A gap of one percentage point looks small and adds up over decades."
+ ],
+ "s-money-2": [
+  "A buffer comes first",
+  "Cash set aside for surprises keeps a car repair from turning into a debt.",
+  "It also means you’re less likely to have to sell an investment on a bad day."
+ ],
+ "s-money-3": [
+  "Inflation is quiet",
+  "If prices rise 3 percent and your savings earn 1 percent, the balance goes up while what it buys goes down.",
+  "Compare returns with inflation, not with zero."
+ ],
+ "s-money-4": [
+  "Spread it out",
+  "Owning many different things doesn’t remove risk, but it stops one bad company from deciding your result.",
+  "Ten companies in the same industry are less spread out than they look."
+ ],
+ "s-money-5": [
+  "Think in price per use",
+  "Costly boots worn every day can be cheaper than a bargain pair worn twice.",
+  "Divide the price by the times you’ll honestly use it."
+ ],
+ "s-money-6": [
+  "Decide once, on payday",
+  "Moving money to savings on payday means deciding once.",
+  "Waiting to see what’s left at the end of the month means deciding every day."
+ ],
+ "s-business-1": [
+  "Profit isn’t cash",
+  "A business can be profitable on paper and still miss payroll, because customers may pay later than suppliers want to be paid.",
+  "Watch the dates money moves, not only the totals."
+ ],
+ "s-business-2": [
+  "Sell it before you build it",
+  "A few people agreeing to pay teaches more than a hundred saying it sounds nice.",
+  "Deliver the first ones by hand, then build what those buyers needed."
+ ],
+ "s-business-3": [
+  "Know your break-even",
+  "Divide your fixed monthly costs by what each sale leaves after its own costs.",
+  "That’s how many sales you need before you earn anything."
+ ],
+ "s-business-4": [
+  "Narrow is easier to recommend",
+  "Bookkeeping for food trucks is easier to remember and pass on than plain bookkeeping.",
+  "You can widen later, once the first group knows you."
+ ],
+ "s-business-5": [
+  "Look after repeat customers",
+  "A returning customer already knows how you work and needs less convincing.",
+  "A quick follow-up after the first order can be some of the cheapest marketing you do."
+ ],
+ "s-business-6": [
+  "Write it down once",
+  "If you’ve explained a task three times, turn it into a one-page checklist.",
+  "It makes training quicker and shows you the steps nobody needs."
+ ],
+ "s-habits-1": [
+  "Make the start tiny",
+  "Putting on your running shoes is easier to begin than running five kilometres.",
+  "Once you’ve started, carrying on often costs less effort than starting did."
+ ],
+ "s-habits-2": [
+  "Tie it to something fixed",
+  "A new habit needs a reminder.",
+  "Attaching it to something you already do, like the first coffee, is steadier than relying on memory."
+ ],
+ "s-habits-3": [
+  "Switching has a price",
+  "After an interruption, part of your mind stays on the last thing for a while.",
+  "Answering messages at a few set times protects the stretches in between."
+ ],
+ "s-habits-4": [
+  "Change the room",
+  "Leaving the phone in another room takes willpower once.",
+  "Ignoring it on the desk takes willpower all afternoon."
+ ],
+ "s-habits-5": [
+  "One missed day is fine",
+  "One skipped day does little harm to a habit.",
+  "The plan worth having ready is what you’ll do the day after."
+ ],
+ "s-habits-6": [
+  "Rest is part of the work",
+  "Short breaks help attention recover, most of all on long, repetitive tasks.",
+  "A break often works better away from the screen you were using."
+ ],
+ "s-learning-1": [
+  "Test yourself early",
+  "Trying to recall something, even badly, usually strengthens memory more than reading it again.",
+  "Close the book and write down what you’ve got."
+ ],
+ "s-learning-2": [
+  "Space it out",
+  "Four short sessions over two weeks usually beat one long session of the same total length.",
+  "Forgetting a little in between makes the next review count for more."
+ ],
+ "s-learning-3": [
+  "Big picture first",
+  "Details stick better when there’s something to attach them to.",
+  "Before the steps, ask what the whole thing is for and what would go wrong without it."
+ ],
+ "s-learning-4": [
+  "Explain it simply",
+  "Telling someone how a thing works shows you exactly where your understanding runs out.",
+  "That gap is the next thing to study."
+ ],
+ "s-learning-5": [
+  "Mix the problems",
+  "Practising one type of question at a time feels smooth.",
+  "Mixing types feels harder, but it trains you to spot which method fits."
+ ],
+ "s-learning-6": [
+  "Easy can mislead you",
+  "Rereading feels good because the words look familiar.",
+  "Recognising a page isn’t the same as being able to use it tomorrow."
+ ],
+ "s-people-1": [
+  "Say the ask first",
+  "Open with what you need and by when, then give the background.",
+  "People read the reasons better once they know what they’re for."
+ ],
+ "s-people-2": [
+  "Say it back",
+  "Putting someone’s point in your own words before you answer catches misunderstandings early.",
+  "It also slows a conversation down when it’s heating up."
+ ],
+ "s-people-3": [
+  "One question at a time",
+  "Three questions in one message often get one answer, usually to the easiest.",
+  "Send the one that matters most."
+ ],
+ "s-people-4": [
+  "Describe, don’t label",
+  "“The report came in Thursday” is something two people can fix.",
+  "“You’re unreliable” is something they can only argue about."
+ ],
+ "s-people-5": [
+  "Leave a silence",
+  "After asking something important, wait.",
+  "People often add the most useful part a few seconds after they seem to have finished."
+ ],
+ "s-people-6": [
+  "A clear no is kind",
+  "A vague maybe keeps someone waiting and planning around you.",
+  "A quick, polite no lets them look elsewhere."
+ ],
+ "s-ai-1": [
+  "It predicts, it doesn’t look up",
+  "On its own, a language model writes by predicting likely next words.",
+  "That’s why it can state a wrong fact in the same confident tone as a right one."
+ ],
+ "s-ai-2": [
+  "Show it an example",
+  "One sample of the result you want often guides an AI better than a paragraph of description.",
+  "It shows the format, the length and the tone at once."
+ ],
+ "s-ai-3": [
+  "Give it the material",
+  "An AI answering from a document you pasted tends to make up less than one answering from memory.",
+  "Ask it to point to the passage it used."
+ ],
+ "s-ai-4": [
+  "Hand over what’s easy to check",
+  "Give AI the jobs where a mistake is easy to spot, like a first draft.",
+  "Be slower with jobs where a mistake stays hidden, like a total nobody adds up again."
+ ],
+ "s-ai-5": [
+  "Small models have a place",
+  "Sorting messages or pulling dates out of text rarely needs the largest model.",
+  "A smaller one can be faster and cheaper, so try both on your own examples."
+ ],
+ "s-ai-6": [
+  "What distilling a model means",
+  "A small model can be trained on a larger model’s answers, so it picks up some of the larger one’s skill.",
+  "That’s a different thing from shortening a text into cards."
+ ],
+ "s-world-1": [
+  "Look for the third thing",
+  "Ice cream sales and sunburns rise together because summer drives both.",
+  "When two things move together, look for a shared cause before blaming either one."
+ ],
+ "s-world-2": [
+  "Why the sky is blue",
+  "Air scatters blue light far more than red, so blue reaches your eyes from every direction.",
+  "At sunset the light crosses more air, and mostly the reds are left."
+ ],
+ "s-world-3": [
+  "Averages hide people",
+  "If nine people earn 40 and one earns 1,000, the average is 136 and nobody earns that.",
+  "The middle value, 40, tells you more."
+ ],
+ "s-world-4": [
+  "Seasons come from tilt",
+  "Earth is slightly closer to the sun in early January, in the middle of the northern winter.",
+  "Seasons come from the planet’s tilt, which changes how directly sunlight lands."
+ ],
+ "s-world-5": [
+  "Why metal feels colder",
+  "A metal rail and a wooden bench left outside overnight end up at about the same temperature.",
+  "The metal feels colder because it pulls heat out of your hand faster."
+ ],
+ "s-world-6": [
+  "Doubling sneaks up on you",
+  "Fold a sheet in half and you double its layers.",
+  "Ten folds would make 1,024, which is why anything that keeps doubling looks harmless right up until it doesn’t."
+ ]
+}

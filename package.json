@@ -1,0 +1,9 @@
+{
+  "name": "tinful",
+  "private": true,
+  "scripts": {
+    "start": "http-server -c-1 -p 8080 .",
+    "test": "node tools/export-lines.cjs --check && node tests/run.cjs && python3 tests/test_voice.py"
+  },
+  "devDependencies": { "http-server": "14.1.1", "jsdom": "31.3.0" }
+}
