@@ -29,6 +29,11 @@ def words(text):
     return [w for w in re.sub(r"[^a-z' ]", " ", text).replace("'", "").split() if w != "and"]
 
 
+def aloud(text):
+    """Numbers with a comma, such as 1,024, written out, because the voice model misreads them."""
+    return re.sub(r"\b\d{1,3}(?:,\d{3})+\b", lambda m: spell(int(m[0].replace(",", ""))) if len(m[0]) < 8 else m[0], text)
+
+
 def missed(want, got):
     """Share of words that were wrong, left out or added."""
     a, b = words(want), words(got)
@@ -97,11 +102,11 @@ class Listener:
 
 
 def record(card, lines, voice, path, say, hear):
-    pcm, at = join([say(x, voice) for x in lines])
+    pcm, at = join([say(aloud(x), voice) for x in lines])
     bad = faults(lines, pcm, at); save(pcm, path)
-    miss = missed(" ".join(lines), hear(path))
+    heard = hear(path); miss = missed(" ".join(lines), heard)
     if miss > .12: bad.append(f"{miss:.0%} of words differ")
-    print(f"{'ok  ' if not bad else 'FAIL'} {card} {voice} {len(pcm) / RATE:.1f}s, words differing {miss:.0%}", *bad, flush=True)
+    print(f"{'ok  ' if not bad else 'FAIL'} {card} {voice} {len(pcm) / RATE:.1f}s, words differing {miss:.0%}", *bad, *([f"\n     heard: {heard}"] if miss else []), flush=True)
     return {"f": str(path.relative_to(ROOT / "voice")), "at": at, "d": round(len(pcm) / RATE, 2), "crc": zlib.crc32("\n".join(lines).encode())}, bad
 
 

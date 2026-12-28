@@ -767,8 +767,8 @@ function sayLines(lines, lang, own, cb, id) {      // cb.line(i), cb.end(), cb.f
   const me = ++turn, live = () => me === turn, how = routeFor(lang, id);
   if (how === 'recorded') {
     const r = REC.cards[id], at = Array.isArray(r.at) ? r.at : [0]; let now = -1;
-    playFile('voice/' + r.f, live, { end: cb.end, time: t => { let i = 0; while (i + 1 < at.length && t >= at[i + 1] - .05) i++; if (i !== now) cb.line(now = i); },
-      fail: why => { if (why === 'tap') cb.fail('Tap Listen once more to start.'); else if (why) { REC.broken = true; cb.fail('The recording couldn\u2019t be loaded. Tap Listen again to use another voice.'); } } });
+    playFile('voice/' + r.f, live, { end: cb.end, time: t => { REC.ok = true; let i = 0; while (i + 1 < at.length && t >= at[i + 1] - .05) i++; if (i !== now) cb.line(now = i); },
+      fail: why => { if (why === 'tap') cb.fail('Tap Listen once more to start.'); else if (why) { if (REC.ok) delete REC.cards[id]; else REC.broken = true; cb.fail('The recording couldn\u2019t be loaded. Tap Listen again to use another voice.'); } } });
     return;
   }
   if (how === 'claude') {
