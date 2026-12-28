@@ -26,7 +26,7 @@ jobs:
         with: { python-version: '3.12' }
       - run: sudo apt-get update -q && sudo apt-get install -yq ffmpeg espeak-ng
       - run: pip install -q torch==2.6.0 --index-url https://download.pytorch.org/whl/cpu
-      - run: pip install -q kokoro==0.9.4 "transformers<5" faster-whisper==1.2.1 && pip list | grep -iE "^(torch|transformers|numpy|misaki|spacy) "
+      - run: pip install -q kokoro==0.9.4 "transformers<5" faster-whisper==1.2.1 "av==14.4.0" && pip list | grep -iE "^(torch|transformers|numpy|misaki|spacy|av) "
       - run: node tools/export-lines.cjs --check
       - run: python tools/make_voice.py "$WHAT" --voice "$VOICE"
         env: { WHAT: '${{ inputs.what }}', VOICE: '${{ inputs.voice }}' }
