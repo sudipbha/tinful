@@ -91,7 +91,9 @@ class Listener:
     def __init__(self):
         from faster_whisper import WhisperModel
         self.model = WhisperModel("base.en", device="cpu", compute_type="int8")
-    def __call__(self, path): return " ".join(s.text for s in self.model.transcribe(str(path), language="en", beam_size=5)[0])
+    def __call__(self, path):  # ffmpeg reads the saved file, so what is checked is what people will hear
+        raw = subprocess.run(["ffmpeg", "-loglevel", "error", "-i", str(path), "-f", "f32le", "-ar", "16000", "-ac", "1", "-"], capture_output=True, check=True).stdout
+        return " ".join(s.text for s in self.model.transcribe(np.frombuffer(raw, "<f4"), language="en", beam_size=5)[0])
 
 
 def record(card, lines, voice, path, say, hear):
