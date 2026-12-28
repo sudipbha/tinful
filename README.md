@@ -18,14 +18,14 @@ It is a plain static site. It has no build step, no server and no keys.
 | Cards, pictures, tins, streak | yes | yes |
 | Saved | privately to the Claude account | in that browser only |
 | Pasted text into cards | yes, with Claude | no, it needs Claude |
-| Voice for starter cards | recordings, once made | recordings, once made |
+| Voice for starter cards | recordings | recordings |
 | Voice for your own cards | Claude's voice where offered, else the device's | natural voice you can download, else the browser's |
 
 The two don't share data. **You, then Backup** copies cards, tins and streak from one to the other.
 
 ## Voice
 
-`voice/manifest.js` lists the recordings, and is empty until they are made. To make them, open **Actions, Record voices, Run workflow**. Run `samples` first: it reads one card in three voices into `voice/samples/`. Then run `all` with the voice you like. GitHub's computers do the work, and every recording is checked for length, clipping, silence and the right words before the app will use it.
+`voice/manifest.js` lists the 48 recordings, one for each starter card. To make them again, open **Actions, Record voices, Run workflow**. Run `samples` first: it reads one card in three voices into `voice/samples/`. Then run `all` with the voice you like. GitHub's computers do the work, and every recording is checked for length, clipping, silence and the right words before the app will use it.
 
 The model is [Kokoro-82M](https://huggingface.co/hexgrad/Kokoro-82M), under the Apache 2.0 licence. The same model can run on the reader's own device (`voice-worker.js`), which is a download of about 110 MB, once. No text is sent anywhere for it.
 
